@@ -1,0 +1,14 @@
+-4996 0xffff bad=0 live=0xffff 0xffff bad=0 live=0xffff 0xffff bad=0 live=0xffff
+-5000 0xffff bad=0 live=0xffff 0x0007 bad=0 live=0x0001 0xffff bad=0 live=0xffff
+-5004 0xffff bad=0 live=0xffff 0xffff bad=1 live=0x0000 0xffff bad=0 live=0xffff
+offset / current mask differences / flag differences / live bitmap differences
+0 0 0 0
+-4 0 0 0
+-4992 0 0 0
+-4996 0 0 0
+-5000 224 48 224
+-5004 96 256 256
+-6144 96 256 256
+-8192 96 256 256
+rows 2304 current mask differences 512 control differences 0
+CSV SHA256 7144d1a7eba4523d91636dd2d8a436a4d8c7d22cbf1e8b6dc1e3b8b6034ba94e
