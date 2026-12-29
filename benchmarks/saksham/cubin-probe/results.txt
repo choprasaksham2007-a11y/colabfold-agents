@@ -1,0 +1,5 @@
+name GPU-left/right constant-left/right flat-diff image-diff comparator-exit
+base 42/43 42/43 0/0 0/0 0
+swap 43/42 43/42 0/0 2/2 0
+reverse 42/43 42/43 0/0 0/0 0
+single 43/43 43/43 1/1 1/1 1
