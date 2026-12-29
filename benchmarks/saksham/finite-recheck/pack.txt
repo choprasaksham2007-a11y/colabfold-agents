@@ -1,0 +1,1 @@
+lengths 95 heads 2 bit_patterns 65536 examined 19443712 finite 18535190 negative_inf 238 other_nonfinite 597692 oob 310592 inactive 1396736

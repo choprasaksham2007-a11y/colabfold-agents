@@ -1,0 +1,11 @@
+163 0xffff bad=0 live=0xffff 0xfffe bad=0 live=0xffff 0xffff bad=1 live=0xffff
+263 0xfffe bad=0 live=0xffff 0xfffe bad=0 live=0xffff 0xfffe bad=0 live=0xffff
+164 0xffff bad=0 live=0xffff 0xffff bad=1 live=0xfffe 0xffff bad=1 live=0xfffe
+264 0xfffe bad=0 live=0xfffe 0xfffe bad=0 live=0xfffe 0xfffe bad=0 live=0xfffe
+original 2304 mask differences at 40 / 50 0 0 fallback flag changes 0
+extended 1152 mask differences at 40 / 50 0 0 fallback flag changes 0
+intentional 2080 mask differences at 40 / 50 0 0 fallback flag changes 0
+cancel 12480 mask differences at 40 / 50 768 960 fallback flag changes 4032
+cases 18016 stock vs revised mask differences 1728
+stock vs control mask differences 0
+SHA256 91f6ce57f0656c7c94be4285a05e8fd80d0f3e8be36407f1b191e9a666a868d8
