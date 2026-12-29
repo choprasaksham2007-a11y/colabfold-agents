@@ -1,0 +1,16 @@
+compiler g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 Cuda compilation tools, release 12.8, V12.8.93
+Same linked .nv_fatbin in all four split outputs d2cfd5f816bb0a555c6cf8c9eb32ec65e970746bc542aff080ad9e7503941485
+C352 730 environments, 3 executables, Python parity a182d4b10eccd574d4cb651bb0c5b87fc8e3ee8cc7afa2bbad325f6b328fee9e
+C353 730 environments, 3 executables, Python parity 345035095a1cb977fa43f0881bee8284c70b7b384cd88af8e8a8cc348aaaac32
+C354 730 environments, 3 executables, Python parity 9157490bc77ced02a74359060e848b0f3cb57c43d238183a5c2d955640944956
+synthetic 730 environments, 3 executables, Python parity c3e811582b39d07479bd95fd7bbde069e078c3aa63d6abfc1745fb74f9dfbbfc
+PASS stale-scope control, keys 4/5 preserved while eligibility changes
+PASS frozen caller, missing and wrong-ABI controls, explicit and absent overrides
+compiler g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 Cuda compilation tools, release 13.0, V13.0.88
+Same linked .nv_fatbin in all four split outputs 9a069192ffa99811cb980aa7b9f1a60486af52290e18734ad5d153c54fb4007f
+C352 730 environments, 3 executables, Python parity a182d4b10eccd574d4cb651bb0c5b87fc8e3ee8cc7afa2bbad325f6b328fee9e
+C353 730 environments, 3 executables, Python parity 345035095a1cb977fa43f0881bee8284c70b7b384cd88af8e8a8cc348aaaac32
+C354 730 environments, 3 executables, Python parity 9157490bc77ced02a74359060e848b0f3cb57c43d238183a5c2d955640944956
+synthetic 730 environments, 3 executables, Python parity c3e811582b39d07479bd95fd7bbde069e078c3aa63d6abfc1745fb74f9dfbbfc
+PASS stale-scope control, keys 4/5 preserved while eligibility changes
+PASS frozen caller, missing and wrong-ABI controls, explicit and absent overrides
