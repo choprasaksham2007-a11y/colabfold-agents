@@ -1,0 +1,10 @@
+CSV SHA256 a1bc2a291cc3e3b4c0d7e91cc8cb7436154fa5ca0009d3a4568d6717537a9a27
+Series 984 rows 195816 per arm 97908
+Wrong tags: correct 0 fault 18992
+Window only: fault visible 75 of 101 cutoffs
+b 160 late 201 trim 201 wrong 64 s 95..158
+b 161 late 201 trim 201 wrong 0 s -
+b 160 late 158 trim 201 wrong 64 s 93..156
+b 161 late 158 trim 201 wrong 64 s 93..156
+b 160 late 201 trim 119 wrong 36 s 123..158
+b 161 late 201 trim 119 wrong 0 s -
