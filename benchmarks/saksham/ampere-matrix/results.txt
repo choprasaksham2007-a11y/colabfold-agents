@@ -1,0 +1,12 @@
+dense: 53 cases, 88575872 elements
+permutation: 41 cases, 4266880 elements
+overflow mix: 41 cases, 4266880 elements
+nonfinite mix: 41 cases, 4266880 elements
+all: 176 cases, 101376512 elements, 1068928 raw differences, 612480 NaN positions
+nvcc L blocks median16_us median32_us paired_delta_pct min_pct max_pct faster
+12 128 24 117.632 94.720 -19.516 -43.982 +13.818 21
+12 400 24 1079.168 913.536 -14.940 -26.237 -0.150 24
+12 600 24 2412.096 2153.344 -11.379 -18.872 -4.517 24
+13 128 24 117.504 94.592 -19.330 -50.135 +52.046 18
+13 400 24 1179.776 1053.184 -12.796 -29.388 +3.209 21
+13 600 24 2347.968 2110.400 -8.815 -16.257 -4.814 24
