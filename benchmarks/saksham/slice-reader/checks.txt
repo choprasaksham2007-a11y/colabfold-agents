@@ -1,0 +1,4 @@
+880 reference cases, two direct arms and a retained-copy control per case
+checked elements per arm: 40955904 FP32 and 68259840 16-bit
+missing snapshot failures 400 stale reader failures 880
+independent whole-buffer digest checks 88 covering 44 distinct plain outputs
